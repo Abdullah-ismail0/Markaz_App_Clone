@@ -1,0 +1,472 @@
+@font-face {
+    font-family: Nunitoregular;
+    src: url(Fonts/Segoe\ UI.ttf);
+}
+
+@font-face {
+    font-family: Nunitobold;
+    src: url(Fonts/Segoe\ UI\ Bold.ttf);
+}
+
+body {
+    padding: 0%;
+    margin: 0%;
+    /* box-sizing: border-box; */
+}
+
+.Main-Conatiner {
+    max-width: 1480px;
+    margin: 0 auto;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    /* padding: 0rem 5rem; */
+    background-color: #F2F3F4;
+    padding-right: 20px;
+    height: 72px;
+    position: fixed;
+    width: 100%;
+}
+
+.navbar img {
+    height: 35xp;
+}
+
+.navbar nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    font-family: Nunitoregular;
+    font-size: 1.1rem;
+    color: #202020;
+}
+
+.nav-btn {
+    background-color: rgb(43, 243, 43);
+    color: black;
+    border: transparent;
+    font-size: larger;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.nav-btn:hover {
+    background-color: #0d0d0e;
+    color: #faf5f5;
+    cursor: pointer;
+    transition: all;
+}
+
+.hamburger {
+    display: none;
+}
+
+.Hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F2F3F4;
+    padding: 100px 80px;
+    z-index: -1;
+    font-family: Nunitoregular;
+
+}
+
+h1 {
+    font-size: 45px;
+    font-family: Nunitobold;
+    src: url(Fonts/Segoe\ UI\ Bold.ttf);
+    letter-spacing: .0;
+    color: #3a3a3a;
+}
+
+.Hero-text p {
+    font-family: Nunitoregular;
+    src: url(Fonts/Segoe\ UI.ttf);
+    font-size: 18px;
+    color: #555454;
+}
+
+.hero-app {
+    background-color: rgb(13, 224, 13);
+    color: #202020;
+    border-radius: 25px;
+    font-size: 20px;
+    border: transparent;
+    padding: 10px;
+    margin-top: 4 px;
+}
+
+.hero-app:hover {
+    color: #f5efef;
+    background-color: rgb(17, 7, 7);
+}
+
+.shop-btn {
+    background-color: #F2F3F4;
+    color: #0e0d0d;
+    border-radius: 25px;
+    border: transparent;
+    font-size: 20px;
+    border: 0.5px solid rgb(206, 201, 201);
+    padding: 12px;
+    margin-top: 12px;
+}
+
+.shop-btn:hover {
+    color: white;
+    background-color: #0e0d0d;
+}
+
+.hero-img img {
+    padding-top: 60px;
+    height: 400px;
+}
+
+.Drp-heading {
+    justify-content: left;
+    font-size: 40px;
+    padding-left: 80px;
+}
+
+.Dropshipping {
+    display: flex;
+}
+
+.Dropshipping img {
+    height: 310px;
+    padding-left: 180px;
+    padding-top: 35px;
+}
+
+.Drop-text {
+    padding-left: 95px;
+    padding-top: 50px;
+}
+
+.head1 {
+    font-size: 30px;
+    font-family: Nunitobold;
+    src: url(Fonts/Segoe\ UI.ttf);
+}
+
+.Drop-text p {
+    font-size: 15px;
+    font-family: Nunitoregular;
+    letter-spacing: 1px;
+    color: #555454;
+}
+
+.drop-btn {
+    margin-top: 20px;
+    font-size: 20px;
+    background-color: rgb(34, 238, 34);
+    border-radius: 25px;
+    border: transparent;
+    padding: 10px 15px;
+}
+
+.drop-btn:hover {
+    color: white;
+    background-color: #0d0d0e;
+}
+
+.main-dashboard {
+    display: flex;
+}
+
+.dashboard {
+    padding-left: 90px;
+    margin-top: 85px;
+}
+
+.dashheading {
+    font-size: 30px;
+    font-family: Nunitobold;
+    src: url(Fonts/Segoe\ UI.ttf);
+}
+
+.dashboard p {
+    margin-top: 10px;
+    font-size: 15px;
+    font-family: Nunitoregular;
+    letter-spacing: 1px;
+    color: #555454;
+}
+
+.dash-btn {
+    margin-top: 20px;
+    font-size: 20px;
+    background-color: rgb(34, 238, 34);
+    border-radius: 25px;
+    border: transparent;
+    padding: 10px 15px;
+}
+
+.dash-btn:hover {
+    color: white;
+    background-color: #0d0d0e;
+}
+
+.dash-img img {
+    height: 350px;
+    margin-left: 155px;
+    margin-top: 65px;
+}
+
+.create-orders {
+    display: flex;
+    margin-top: 65px;
+}
+
+.tools-img img {
+    height: 380px;
+    padding-left: 150px;
+    padding-top: 25px;
+}
+
+.order-text {
+    padding-left: 95px;
+    padding-top: 50px;
+}
+
+.orderhead {
+    font-size: 30px;
+    font-family: Nunitobold;
+    src: url(Fonts/Segoe\ UI.ttf);
+}
+
+.order-text p {
+    font-size: 15px;
+    font-family: Nunitoregular;
+    letter-spacing: 1px;
+    color: #555454;
+}
+
+.order-btn {
+    margin-top: 20px;
+    font-size: 20px;
+    background-color: rgb(34, 238, 34);
+    border-radius: 25px;
+    border: transparent;
+    padding: 10px 15px;
+}
+
+.oder-btn:hover {
+    color: white;
+    background-color: #0d0d0e;
+}
+
+.main-product {
+    background-color: #F2F3F4;
+    /* display: flex; */
+}
+
+.products {
+    display: flex;
+}
+
+.product-heading {
+    padding-top: 75px;
+    font-size: 38px;
+    padding-left: 80px;
+    font-family: Nunitobold;
+    src: url(Fonts/Segoe\ UI.ttf);
+}
+
+.producthead {
+    padding-top: 75px;
+    font-size: 30px;
+    padding-left: 80px;
+    font-family: Nunitoregular;
+    src: url(Fonts/Segoe\ UI.ttf);
+}
+
+.product-text p {
+    font-size: 20px;
+    padding-left: 80px;
+    font-family: Nunitoregular;
+    color: #555454;
+}
+
+.product-btn {
+    margin-top: 20px;
+    font-size: 20px;
+    background-color: rgb(34, 238, 34);
+    border-radius: 25px;
+    border: transparent;
+    padding: 10px 15px;
+    margin-left: 80px;
+}
+
+.product-btn:hover {
+    color: white;
+    background-color: #0d0d0e;
+}
+
+.product-img img {
+    height: 320px;
+    margin-left: 155px;
+    margin-top: 65px;
+}
+.Sameless-Signup {
+    display: flex;
+    margin-top: 65px;
+}
+.women-img img {
+    height: 370px;
+    padding-left: 150px;
+    padding-top: 25px;
+}
+
+.signup-text {
+    padding-left: 95px;
+    padding-top: 50px;
+}
+
+.signhead {
+    font-size: 30px;
+    font-family: Nunitobold;
+    src: url(Fonts/Segoe\ UI.ttf);
+}
+
+.signup-text p {
+    font-size: 15px;
+    font-family: Nunitoregular;
+    letter-spacing: 1px;
+    color: #555454;
+}
+
+.sign-btn {
+    margin-top: 20px;
+    font-size: 20px;
+    background-color: rgb(34, 238, 34);
+    border-radius: 25px;
+    border: transparent;
+    padding: 10px 15px;
+}
+
+.sign-btn:hover {
+    color: white;
+    background-color: #0d0d0e;
+}
+.Financial-independence {
+    display: flex;
+}
+
+.finance-text{
+    padding-left: 90px;
+    margin-top: 85px;
+}
+
+.financehead {
+    font-size: 30px;
+    font-family: Nunitobold;
+    src: url(Fonts/Segoe\ UI.ttf);
+}
+
+.finance-text p {
+    margin-top: 10px;
+    font-size: 15px;
+    font-family: Nunitoregular;
+    letter-spacing: 1px;
+    color: #555454;
+}
+
+.finance-btn {
+    margin-top: 20px;
+    font-size: 20px;
+    background-color: rgb(34, 238, 34);
+    border-radius: 25px;
+    border: transparent;
+    padding: 10px 15px;
+}
+
+.finance-btn:hover {
+    color: white;
+    background-color: #0d0d0e;
+}
+
+.finance-img img {
+    height: 350px;
+    margin-left: 165px;
+    margin-top: 65px;
+}
+.main-box{
+    text-align: center;
+    padding: 20px;
+}
+  
+.journeyhead{
+      font-size: 30px;
+    font-family: Nunitobold;
+    src: url(Fonts/Segoe\ UI.ttf);
+    padding-bottom: 20px;
+}
+
+.logos{
+    display: flex;
+  flex-wrap: wrap;
+ justify-content: center;
+ gap: 30px;
+ background: linear-gradient(to bottom,#c6f4d6,#ffffff);
+ padding: 20px;
+ border-radius: 10px;
+ box-shadow: 0 0 10px rgba(0, 0,0,1);
+ height:auto;
+ width: 80%;
+ margin-left: 70px;
+ 
+} 
+.logo img{
+    width: 100%;
+    height: auto;
+}
+.Box{
+    background-image:url(./Resourses/Green.png);
+    height: 350px;
+    width: 80%;
+    margin-left: 70px;
+}
+
+
+
+
+
+
+
+@media(max-width:990px) {
+    .navbar nav ul li a {
+        display: none;
+        justify-content: center;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        font-size: 35px;
+    }
+
+    .hero-app .shop-btn {
+        margin: 10px;
+        width: 100%;
+    }
+
+    .Hero {
+        flex-direction: column;
+    }
+
+    .
+}
+
+@media(max-wkidth:576px) {}
